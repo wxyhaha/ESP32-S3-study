@@ -1,0 +1,6 @@
+- [学习笔记内容格式](feedback_note_content_format.md) — markdown，必需：理论知识（前端类比）+ 关键代码 + 问题记录 + 踩坑清单
+- [笔记更新时机](feedback_update_timing.md) — 只在用户发出更新指令时生成笔记和进度，不在学习开始时自动创建
+- [计划含完整代码](feedback_plan_includes_code.md) — 每日学习计划中必须包含完整的可运行代码
+- [开始学习流程](procedure_daily_plan_generation.md) — 用户说开始学习时，综合学习计划/学习笔记/PDF，生成当日详细计划文档
+- [笔记存放位置](feedback_notes_folder_structure.md) — 日常笔记在 笔记/ 文件夹，不在 _daily/ 中
+- [关键代码要求](feedback_study_notes.md) — 被内容格式记忆取代，保留作引用

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import fitz; print\\('PyMuPDF available'\\)\")",
+      "Bash(python3 -c \"import PyPDF2; print\\('PyPDF2 available'\\)\")",
+      "Bash(python3 -c \"import pdfminer; print\\('pdfminer available'\\)\")",
+      "Bash(python3 -c \"import pdfplumber; print\\('pdfplumber available'\\)\")",
+      "Bash(python3 -c \"import pdfminer.high_level; print\\('pdfminer.high_level available'\\)\")",
+      "Bash(pip install *)",
+      "Bash(python3 *)",
+      "Read(//usr/**)",
+      "Read(//c/Users/wxy/AppData/Local/Programs/Python/**)",
+      "Bash(/c/Users/wxy/AppData/Local/Programs/Python/Python313/python.exe *)",
+      "WebSearch",
+      "Bash(ls *)"
+    ]
+  }
+}
